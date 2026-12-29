@@ -14,6 +14,6 @@ Currently working on REST APIs, relational databases, and building a Go microser
 - *Coming soon:* Go microservices backend (expense analytics, savings goals & daily schedule management).
 
 #### 📫 Contact
-- Telegram: `@твой_ник`
-- LinkedIn: `[ссылка]`
-- Email: `твоя_почта@gmail.com`
+- Telegram: `@alikhanqk`
+- LinkedIn: `---`
+- Email: `alihan77756213006@gmail.com`
